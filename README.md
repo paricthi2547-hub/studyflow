@@ -1,10 +1,10 @@
 # StudyFlow
 
-Assignment and Lab Tracker
+Assignment and Lab 
 
 ## Description
 
-A web application that helps university students...
+A web application that helps university students
 manage assignments, programming labs, and deadlines.
 
 ## Planned Features
